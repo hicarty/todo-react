@@ -1,0 +1,16 @@
+body {
+  background-color: #f0f2f5;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+.list-group-item:hover {
+  background-color: #f8f9fa !important;
+}
+
+span {
+  transition: all 0.2s ease-in-out;
+}
+
+span:hover {
+  text-decoration-color: #0d6efd;
+}
